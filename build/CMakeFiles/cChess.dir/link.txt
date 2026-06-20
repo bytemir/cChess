@@ -1,0 +1,1 @@
+/usr/bin/cc -Wl,--dependency-file=CMakeFiles/cChess.dir/link.d CMakeFiles/cChess.dir/src/main.c.o -o cChess  /home/emir/.local/share/vcpkg/installed/x64-linux/debug/lib/libSDL2d.a -lSDL2_image -lm -pthread
